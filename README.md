@@ -43,7 +43,7 @@ Please use [GitHub Issues](https://github.com/HolySpiritJesus/colours-of-scriptu
 - Technical problems or bugs.
 - Ideas for future features.
 
-Version 0.2.0 incorporates feedback from an early user. Version 0.1.0 remains available as a tagged release; future versions may respond to community needs. Please avoid including private information in public feedback.
+Versions 0.2.0 and 0.3.0 incorporate feedback from an early user. Earlier releases remain available; future versions may respond to community needs. Please avoid including private information in public feedback.
 
 ## Software freedom and licensing
 
@@ -65,11 +65,11 @@ Scripture quotations are from the public-domain World English Bible British Edit
 
 ## Current release
 
-Version 0.2.0 — Community feedback beta.
+Version 0.3.0 — Community feedback beta.
 
-Seven original biblical illustrations and 269 interactive colouring regions, including a 135-region Christmas wreath and wooden cross with three Scripture passages. Existing saved progress remains compatible. Choose a scene and numbered colour, tap matching regions, use zoom, hint, undo and reset, export/import progress or save your visible artwork as SVG.
+Eight original biblical illustrations and 441 interactive colouring regions, including a 135-region Christmas wreath and wooden cross, and a 172-region original stained-glass depiction of Mary in prayer. Existing saved progress remains compatible. Choose a scene and numbered colour, tap matching regions, use zoom, hint, undo and reset, export/import progress or save your visible artwork as SVG.
 
-This is a standalone HTML5 application, not a native Android or iOS app or an installable PWA. The source in `dist/` matches the published beta. The original vector geometry is recorded in `dist/artwork_manifest.json`; the new numbered illustration is also available as `dist/heart-wreath-numbered.svg`.
+This is a standalone HTML5 application, not a native Android or iOS app or an installable PWA. The source in `dist/` matches the published beta. The original vector geometry is recorded in `dist/artwork_manifest.json`; the two new numbered illustrations are also available as `dist/heart-wreath-numbered.svg` and `dist/mary-prayer-numbered.svg`.
 
 ## Development and tests
 

@@ -1,3 +1,13 @@
+# v0.3.0 — Mary’s song of praise
+
+- Added an original CC0 stained-glass-style composition of Mary in prayer, with a cross, doves and flowers: 172 numbered colourable regions and 18 palette colours.
+- Added Luke 1:46–47 (excerpt), John 2:5 and Philippians 4:6–7, verified against the public-domain World English Bible British Edition.
+- Eight illustrations, 441 regions total. All seven previous illustrations and their identifiers are unchanged, with locally saved progress and import/export compatibility retained.
+- Includes the standalone numbered SVG and updated offline source ZIP. No external runtime dependencies, ads, tracking, accounts or paid features.
+- Automated logic tests cover completion of all eight illustrations, upgrade compatibility, hints, zoom, undo, reset, import sanitisation and privacy checks. These tests do not replace physical device testing.
+
+Application: GPL-3.0-or-later. Original artwork: CC0-1.0 to the extent legally possible. Scripture: public domain.
+
 # v0.2.0 — Community feedback beta
 
 - Added an original, CC0 Christmas wreath and wooden cross illustration: 135 numbered regions and the devotional phrase “With Jesus in my heart, I have nothing to fear.”

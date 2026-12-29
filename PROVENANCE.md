@@ -20,6 +20,12 @@ Scripture: World English Bible British Edition, public domain. Translation name 
 
 The seventh illustration is newly composed original geometric SVG art inspired only by the general concept of a Christmas wreath around a wooden cross; no third-party artwork is incorporated. The devotional phrase is not a Scripture quotation. The three new verses were verified against the linked WEB British Edition text.
 
-The precise verses, artwork geometry and palettes are also recorded in dist/artwork_manifest.json. The HTML, manifest and accompanying licences in dist/ are the v0.2.0 public beta. No private development audit or tester records are included.
+| Mary’s song of praise | Luke 1:46–47 (excerpt) | https://ebible.org/engwebpb/LUK01.htm |
+| Mary’s song of praise | John 2:5 | https://ebible.org/engwebpb/JHN02.htm |
+| Mary’s song of praise | Philippians 4:6–7 | https://ebible.org/engwebpb/PHP04.htm |
+
+The eighth illustration is an original, asymmetrical stained-glass-style vector composition of Mary praying, with doves, flowers and a cross. It was inspired by general devotional motifs only; no pixels, linework or interface assets from the supplied commercial screenshot were used. Facial ink details are non-interactive. Scripture wording was verified against the cited WEB British Edition.
+
+The precise verses, artwork geometry and palettes are also recorded in dist/artwork_manifest.json. The HTML, manifest and accompanying licences in dist/ are the v0.3.0 public beta. No private development audit or tester records are included.
 
 There are no external runtime libraries, SDKs, fonts or asset dependencies.
