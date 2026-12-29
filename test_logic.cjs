@@ -10,11 +10,28 @@ function boot(){
  let ctx=vm.createContext({document:{getElementById:element},window:{scrollTo(){},addEventListener(){}},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},confirm:()=>confirm,alert:()=>{},console,JSON,Set,Number,Error,Math});
  vm.runInContext(code,ctx);return {ctx,run:s=>vm.runInContext(s,ctx),element}
 }
+const priorProgress={creation:[0,1],noah:[0]};
 let {run,element}=boot();
-assert.equal(run('pages.length'),6);
-assert.equal(run('pages.reduce((a,p)=>a+p.regions.length,0)'),134);
+const originalIds=JSON.parse(run('JSON.stringify(pages.slice(0,6).map(p=>p.id))'));
+const oldState=Object.fromEntries(originalIds.map(id=>[id,[0,1]]));
+storage.set('colours-of-scripture-v1',JSON.stringify(oldState));
+const upgrade=boot();
+assert.equal(upgrade.run('key'),'colours-of-scripture-v1');
+assert.equal(upgrade.run('pages.slice(0,6).every(p=>filled(p).length===2)'),true);
+assert.equal(upgrade.run('filled(pages[6]).length'),0);
+storage.clear();({run,element}=boot());
+run("openPage('heart-wreath')");
+assert.match(element('related-verses').innerHTML,/Psalm 27:1/);
+assert.match(element('related-verses').innerHTML,/2 Timothy 1:7/);
+assert.match(run("svg(current,'export')"),/I have nothing to fear/);
+assert.equal(run('current.regions.length'),135);
+run("openPage('creation')");
+assert.equal(element('related-verses').innerHTML,'');
+console.log('PASS old six-page progress preserved in v0.2.0, additional Scripture and devotional export');
+assert.equal(run('pages.length'),7);
+assert.equal(run('pages.reduce((a,p)=>a+p.regions.length,0)'),269);
 assert.equal(run('pages.every(p=>new Set(p.regions.map(r=>r.id)).size===p.regions.length && p.regions.every(r=>r.c>=0&&r.c<p.palette.length&&r.x>=0&&r.x<480&&r.y>=0&&r.y<560))'),true);
-console.log('PASS 6 pages, 134 unique valid regions and palette indices');
+console.log('PASS 7 pages, 269 unique valid regions and palette indices');
 run("openPage('creation'); selected=1; paint(0)");assert.equal(run('filled(current).length'),0);
 run('selected=current.regions[0].c; paint(current.regions[0].id)');assert.equal(run('filled(current).length'),1);
 run('paint(current.regions[0].id)');assert.equal(run('filled(current).length'),1);

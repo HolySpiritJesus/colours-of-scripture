@@ -14,6 +14,12 @@ Scripture: World English Bible British Edition, public domain. Translation name 
 | Peace, be still | Mark 4:39 | https://ebible.org/engwebpb/MRK04.htm |
 | He is risen | Luke 24:6 (excerpt) | https://ebible.org/engwebpb/LUK24.htm |
 
-The precise verses, artwork geometry and palettes are also recorded in dist/artwork_manifest.json. The HTML, manifest and accompanying licences in dist/ are the existing public beta. No private development audit or tester records are included.
+| With Jesus in my heart | John 14:27 | https://ebible.org/engwebpb/JHN14.htm |
+| With Jesus in my heart | Psalm 27:1 | https://ebible.org/engwebpb/PSA027.htm |
+| With Jesus in my heart | 2 Timothy 1:7 | https://ebible.org/engwebpb/2TI01.htm |
+
+The seventh illustration is newly composed original geometric SVG art inspired only by the general concept of a Christmas wreath around a wooden cross; no third-party artwork is incorporated. The devotional phrase is not a Scripture quotation. The three new verses were verified against the linked WEB British Edition text.
+
+The precise verses, artwork geometry and palettes are also recorded in dist/artwork_manifest.json. The HTML, manifest and accompanying licences in dist/ are the v0.2.0 public beta. No private development audit or tester records are included.
 
 There are no external runtime libraries, SDKs, fonts or asset dependencies.
