@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Colours of Scripture</title><meta name="description" content="Free Bible colour-by-number with six original illustrations, Scripture and local progress. No advertising or accounts.">
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#292f2b;background:#f7f4ec;--green:#2e624e;--muted:#667368;--line:#dfded3;--paper:#fffdf7}*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}button:focus-visible,[tabindex]:focus-visible{outline:3px solid #a06520;outline-offset:3px}header{max-width:1200px;margin:auto;padding:22px 30px;display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:43px;height:43px;border-radius:50%;background:var(--green);color:#f9e3a5;display:grid;place-items:center;font-size:29px}.brand h1{font:600 23px Georgia,serif;margin:0}.brand small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.offline{font-size:12px;color:var(--green);display:flex;align-items:center;gap:6px}.offline::before{content:"";width:8px;height:8px;background:#44936b;border-radius:50%}main{max-width:1200px;margin:auto;padding:28px 30px 40px}.hero{display:grid;grid-template-columns:1fr 190px;align-items:center;gap:25px;padding:28px 32px;background:#e8eee4;border:1px solid #d9e4d3;border-radius:18px;margin-bottom:34px}.hero h2{font:500 clamp(32px,5vw,53px)/1.05 Georgia,serif;letter-spacing:-1.5px;margin:8px 0 14px}.hero p{max-width:480px;color:#4d6657;line-height:1.6;margin:0}.eyebrow{color:#58715f;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:750}.hero svg{max-height:160px;width:100%;border-radius:12px;border:1px solid #6c7f75;box-shadow:0 4px 12px #173d2822}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}.section-head h2{font:500 28px Georgia,serif;margin:0}.sub{font-size:13px;color:var(--muted)}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tile{border:1px solid var(--line);padding:0;border-radius:13px;overflow:hidden;text-align:left;background:var(--paper);color:inherit;box-shadow:0 3px 10px #223a2510}.tile:hover{border-color:#72917a;transform:translateY(-2px)}.tile svg{display:block;width:100%;height:190px;background:#dfdfd5;object-fit:cover}.tile-copy{padding:13px 15px 15px}.tile h3{font:600 19px Georgia,serif;margin:0 0 5px}.progress{height:5px;background:#e9e9de;border-radius:10px;overflow:hidden;margin:11px 0 4px}.progress span{display:block;background:#4b8062;height:100%;border-radius:10px}.meta{display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:12px}.primary,.outline,.quiet{border:0;padding:10px 15px;border-radius:9px;font-weight:650;min-height:42px;background:var(--green);color:white}.outline{background:var(--paper);color:var(--green);border:1px solid #cdd8ce}.quiet{background:transparent;color:var(--green);padding:8px}.primary:disabled,.outline:disabled{opacity:.45;cursor:default}.actions{display:flex;gap:7px;flex-wrap:wrap}.studio{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(270px,1fr);gap:25px;align-items:start}.canvasbox{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}.canvasbar{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;padding:0 0 10px}.canvaswrap{height:min(65vh,650px);min-height:320px;overflow:auto;background:#e4e5db;border:1px solid #c6cec2;border-radius:10px;display:block;text-align:center;overscroll-behavior:contain;padding:10px}.canvaswrap svg{display:block;margin:auto;max-width:none;height:auto;touch-action:manipulation}.region{cursor:pointer;stroke:#404744;stroke-width:1.7;stroke-linejoin:round}.region.hint{stroke:#c1791e;stroke-width:5}.region.available{fill:#e7eee0}.number{pointer-events:none;fill:#454c47;font-weight:700;dominant-baseline:central;text-anchor:middle;user-select:none}.side{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px;position:sticky;top:12px}.side h2{font:500 32px/1.1 Georgia,serif;margin:6px 0 14px}.verse{font:italic 19px/1.5 Georgia,serif;color:#43584b;margin:0 0 12px}.rule{border:0;border-top:1px solid var(--line);margin:18px 0}.paint-controls{padding:13px 4px 0}.paint-controls .sub{margin:4px 0 8px}.palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.swatch{border:2px solid transparent;border-radius:10px;background:#eee;padding:5px;min-width:0;color:#26302a;display:flex;flex-direction:column;align-items:center;gap:3px;font-weight:bold}.swatch.selected{border:2px solid var(--green);box-shadow:0 0 0 2px #d5e1d7;background:#f4f7ef}.dot{width:32px;height:32px;border:1px solid #0003;border-radius:50%;display:grid;place-items:center;color:white;text-shadow:0 1px 2px #000,0 -1px 2px #000;font-size:14px}.swatch small{font-size:10px;color:var(--muted)}.status{min-height:46px;font-size:14px;line-height:1.5;color:var(--green);margin:12px 0}.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:26px;color:var(--muted);font-size:12px}.footer button{border:0;background:none;color:var(--green);text-decoration:underline;cursor:pointer;padding:0}.hidden{display:none!important}details{border-top:1px solid var(--line);margin-top:18px;padding-top:12px}summary{cursor:pointer;font-weight:650;color:var(--green)}details p{font-size:13px;line-height:1.5}dialog{border:1px solid var(--line);background:var(--paper);color:inherit;border-radius:14px;max-width:550px;width:90%;padding:25px;box-shadow:0 15px 55px #0003}dialog::backdrop{background:#20392b66}.storage-warning{color:#a05a20}.completion{background:#e8f1e3;padding:12px;border-radius:8px;font-weight:650;color:#23583c;margin:12px 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:760px){header{padding:16px}.brand h1{font-size:19px}.brand small{display:none}main{padding:18px 14px}.hero{grid-template-columns:1fr 90px;padding:20px 17px;gap:10px;margin-bottom:24px}.hero h2{font-size:32px}.hero p{font-size:13px}.hero svg{max-height:130px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile svg{height:155px}.tile-copy{padding:10px}.tile h3{font-size:16px}.studio{display:flex;flex-direction:column;gap:12px}.canvasbox,.side{width:100%}.canvaswrap{height:48vh;min-height:250px}.side{position:static;padding:15px}.side h2{font-size:25px}.verse{font-size:17px}.palette{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.swatch{padding:3px}.dot{width:30px;height:30px}.section-head{align-items:flex-start}.section-head h2{font-size:23px}.actions{gap:5px}.outline,.primary{font-size:13px;padding:9px 10px}.meta{font-size:11px}.offline{font-size:11px}.footer{padding-top:20px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="brandmark" aria-hidden="true">✦</div><div><h1>Colours of Scripture</h1><small>Colour, reflect, rest.</small></div></div><span class="offline">Public beta · v0.1.0</span></header>
+<main>
+<section id="library">
+<div class="hero"><div><span class="eyebrow">Scripture through art</span><h2>Be still.<br>Find colour in His Word.</h2><p>Take a moment to reflect with six original illustrations. Choose a picture and fill its numbered spaces, one colour at a time.</p></div><div id="hero-art"></div></div>
+<div class="section-head"><h2>Artwork library</h2><span class="sub" id="library-count"></span></div><div class="gallery" id="gallery"></div>
+</section>
+<section id="studio" class="hidden">
+<div class="section-head"><button class="quiet" id="back">← Artwork library</button><span class="sub" id="scene-index"></span></div>
+<div class="studio"><div class="canvasbox"><div class="canvasbar"><div class="actions"><button class="outline" id="minus" aria-label="Zoom out">−</button><button class="outline" id="zoom" aria-label="Reset zoom">100%</button><button class="outline" id="plus" aria-label="Zoom in">+</button></div><div class="actions"><button class="outline" id="undo">Undo</button><button class="outline" id="hint">Hint</button></div></div><div class="canvaswrap" id="canvaswrap"><div id="drawing"></div></div><div class="paint-controls"><strong>Choose a colour</strong><p class="sub">Tap a matching numbered region.</p><div class="palette" id="palette"></div><p id="status" class="status" role="status" aria-live="polite"></p></div></div>
+<aside class="side"><span class="eyebrow" id="ref"></span><h2 id="title"></h2><p class="verse" id="verse"></p><span class="sub">World English Bible British Edition</span><hr class="rule"><div class="meta"><strong>Progress</strong><span id="progress-label"></span></div><div class="progress"><span id="progress-bar"></span></div><div id="complete" class="completion hidden">Your picture is complete. Take a moment to reflect on the Scripture.</div><hr class="rule"><div class="actions"><button class="outline" id="export-art">Save artwork</button><button class="outline" id="reset">Reset picture</button></div><details><summary>Artwork &amp; Scripture credits</summary><p>Original illustration created for Colours of Scripture; released under CC0 1.0 to the extent legally possible. Scripture is public-domain WEB British Edition. The source reference is shown below.</p><p id="source"></p></details></aside></div>
+</section>
+<footer class="footer"><span id="storage-msg">No advertising · No accounts · No tracking</span><div class="actions"><button id="save-progress">Export progress</button><button id="load-progress">Import progress</button><button id="about">About &amp; privacy</button></div></footer>
+<input type="file" id="file" accept=".json,application/json" class="hidden">
+</main><dialog id="about-dialog"><h2>About Colours of Scripture</h2><p>Public beta · version 0.1.0</p><p>No third-party code, remote assets, analytics or advertisements. All artwork and verses are embedded. Progress is stored locally in your browser where permitted. Export it manually before clearing browser data or moving devices.</p><p>Application code: GNU GPL v3 or later. Original illustrations: CC0 1.0 dedication to the extent permitted by law. Scripture: World English Bible British Edition (public domain; translation name is a trademark). No content from commercial Bible Color apps.</p><p>Not an Android APK or native iOS app. Once loaded, gameplay needs no network. Download the standalone HTML to use offline without hosting; saving and download behaviour vary by browser. The hosting platform may process ordinary access logs.</p><p><a href="source.zip" download>Download complete application source and licences</a> · <a href="index.html" download="Colours_of_Scripture.html">Download standalone offline HTML</a></p><button class="primary" id="close-about">Close</button></dialog>
+<script>
+'use strict';
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Colours of Scripture private prototype, 2026.
+   Original illustration data: CC0-1.0 to the extent legally possible.
+   Scripture: public domain, World English Bible British Edition.
+*/
+const pages=[{"id": "creation", "title": "Let there be light", "ref": "Genesis 1:3", "verse": "God said, “Let there be light,” and there was light.", "source": "GEN01.htm", "palette": ["#243c68", "#547cb0", "#a4d8dc", "#f9d56d", "#f1a05d", "#397e85", "#275a76", "#f6eed8"], "regions": [{"d": "M0 0 L480 0 L480 560 L0 560 Z", "c": 0, "x": 330, "y": 278, "id": 0, "size": 16}, {"d": "M240 195 L0 0 L130 0 Z", "c": 1, "x": 88, "y": 0, "id": 1, "size": 16}, {"d": "M240 195 L130 0 L240 0 Z", "c": 2, "x": 189, "y": 0, "id": 2, "size": 16}, {"d": "M240 195 L240 0 L350 0 Z", "c": 3, "x": 290, "y": 0, "id": 3, "size": 16}, {"d": "M240 195 L350 0 L480 0 Z", "c": 4, "x": 399, "y": 0, "id": 4, "size": 16}, {"d": "M240 195 L480 0 L480 145 Z", "c": 2, "x": 479, "y": 92, "id": 5, "size": 16}, {"d": "M240 195 L480 145 L480 300 Z", "c": 1, "x": 479, "y": 219, "id": 6, "size": 16}, {"d": "M240 195 L0 300 L0 145 Z", "c": 1, "x": 0, "y": 219, "id": 7, "size": 16}, {"d": "M240 195 L0 145 L0 0 Z", "c": 2, "x": 0, "y": 83, "id": 8, "size": 16}, {"d": "M157 195 A83 83 0 1 0 323 195 A83 83 0 1 0 157 195 Z", "c": 3, "x": 194, "y": 145, "id": 9, "size": 16}, {"d": "M188 195 A52 52 0 1 0 292 195 A52 52 0 1 0 188 195 Z", "c": 4, "x": 233, "y": 156, "id": 10, "size": 16}, {"d": "M214 195 A26 26 0 1 0 266 195 A26 26 0 1 0 214 195 Z", "c": 7, "x": 240, "y": 194, "id": 11, "size": 16}, {"d": "M0 300 Q120 260 240 300 T480 300 V560 H0 Z", "c": 5, "x": 168, "y": 323, "id": 12, "size": 16}, {"d": "M0 350 Q60 322 120 350 T240 350 T360 350 T480 350 V560 H0 Z", "c": 6, "x": 51, "y": 363, "id": 13, "size": 16}, {"d": "M0 404 Q60 376 120 404 T240 404 T360 404 T480 404 V560 H0 Z", "c": 2, "x": 51, "y": 417, "id": 14, "size": 16}, {"d": "M0 458 Q60 430 120 458 T240 458 T360 458 T480 458 V560 H0 Z", "c": 5, "x": 50, "y": 471, "id": 15, "size": 16}, {"d": "M0 512 Q60 484 120 512 T240 512 T360 512 T480 512 V560 H0 Z", "c": 6, "x": 59, "y": 559, "id": 16, "size": 16}, {"d": "M52.0 22.0 L55.2 31.8 L65.0 35.0 L55.2 38.2 L52.0 48.0 L48.8 38.2 L39.0 35.0 L48.8 31.8 Z", "c": 7, "x": 51, "y": 34, "id": 17, "size": 7}, {"d": "M440.0 32.0 L443.2 41.8 L453.0 45.0 L443.2 48.2 L440.0 58.0 L436.8 48.2 L427.0 45.0 L436.8 41.8 Z", "c": 7, "x": 439, "y": 44, "id": 18, "size": 7}, {"d": "M64.0 261.0 L67.5 271.5 L78.0 275.0 L67.5 278.5 L64.0 289.0 L60.5 278.5 L50.0 275.0 L60.5 271.5 Z", "c": 7, "x": 63, "y": 274, "id": 19, "size": 7}, {"d": "M410.0 256.0 L413.5 266.5 L424.0 270.0 L413.5 273.5 L410.0 284.0 L406.5 273.5 L396.0 270.0 L406.5 266.5 Z", "c": 7, "x": 409, "y": 269, "id": 20, "size": 7}]}, {"id": "rainbow", "title": "The promise of the rainbow", "ref": "Genesis 9:13", "verse": "I set my rainbow in the cloud, and it will be a sign of a covenant between me and the earth.", "source": "GEN09.htm", "palette": ["#b7dbe5", "#e76e65", "#efaa55", "#f4d873", "#6ba878", "#517da9", "#8874ab", "#f5f0de", "#92573d", "#c88b4e"], "regions": [{"d": "M0 0 L480 0 L480 560 L0 560 Z", "c": 0, "x": 479, "y": 0, "id": 0, "size": 16}, {"d": "M30 270 A210 210 0 0 1 450 270 L426 270 A186 186 0 0 0 54 270 Z", "c": 1, "x": 103, "y": 126, "id": 1, "size": 16}, {"d": "M54 270 A186 186 0 0 1 426 270 L402 270 A162 162 0 0 0 78 270 Z", "c": 2, "x": 181, "y": 106, "id": 2, "size": 16}, {"d": "M78 270 A162 162 0 0 1 402 270 L378 270 A138 138 0 0 0 102 270 Z", "c": 3, "x": 137, "y": 160, "id": 3, "size": 16}, {"d": "M102 270 A138 138 0 0 1 378 270 L354 270 A114 114 0 0 0 126 270 Z", "c": 4, "x": 114, "y": 258, "id": 4, "size": 16}, {"d": "M126 270 A114 114 0 0 1 354 270 L330 270 A90 90 0 0 0 150 270 Z", "c": 5, "x": 278, "y": 175, "id": 5, "size": 15.7}, {"d": "M150 270 A90 90 0 0 1 330 270 L306 270 A66 66 0 0 0 174 270 Z", "c": 6, "x": 211, "y": 197, "id": 6, "size": 15.7}, {"d": "M17 255 Q0 233 27 225 Q43 200 63 222 Q93 213 100 237 Q113 254 87 263 H27 Z", "c": 7, "x": 46, "y": 239, "id": 7, "size": 16}, {"d": "M387 255 Q370 233 397 225 Q413 200 433 222 Q463 213 470 237 Q483 254 457 263 H397 Z", "c": 7, "x": 416, "y": 239, "id": 8, "size": 16}, {"d": "M0 350 Q120 313 240 350 T480 350 V560 H0 Z", "c": 5, "x": 75, "y": 369, "id": 9, "size": 16}, {"d": "M0 420 Q120 385 240 420 T480 420 V560 H0 Z", "c": 0, "x": 92, "y": 438, "id": 10, "size": 16}, {"d": "M0 490 Q120 455 240 490 T480 490 V560 H0 Z", "c": 5, "x": 113, "y": 559, "id": 11, "size": 16}, {"d": "M95 326 L385 326 L350 418 L135 418 Z", "c": 8, "x": 148, "y": 399, "id": 12, "size": 16}, {"d": "M109 352 L371 352 L360 381 L122 381 Z", "c": 9, "x": 132, "y": 366, "id": 13, "size": 16}, {"d": "M152 257 L328 257 L328 326 L152 326 Z", "c": 9, "x": 165, "y": 270, "id": 14, "size": 16}, {"d": "M135 257 L240 196 L345 257 Z", "c": 8, "x": 239, "y": 229, "id": 15, "size": 16}, {"d": "M177 278 L213 278 L213 312 L177 312 Z", "c": 7, "x": 193, "y": 294, "id": 16, "size": 16}, {"d": "M222 278 L258 278 L258 312 L222 312 Z", "c": 7, "x": 238, "y": 294, "id": 17, "size": 16}, {"d": "M267 278 L303 278 L303 312 L267 312 Z", "c": 7, "x": 283, "y": 294, "id": 18, "size": 16}, {"d": "M210 154 Q188 128 163 140 Q190 166 219 173 Q243 189 266 164 L287 151 L264 151 Q254 135 243 151 L230 160 Q222 146 210 154 Z", "c": 7, "x": 253, "y": 158, "id": 19, "size": 16}]}, {"id": "shepherd", "title": "Beside still waters", "ref": "Psalm 23:1", "verse": "The LORD is my shepherd; I shall lack nothing.", "source": "PSA023.htm", "palette": ["#d4e6e7", "#85bbc5", "#f4d382", "#679762", "#97bf79", "#725844", "#fff4d9", "#b38b6b", "#518d9f"], "regions": [{"d": "M0 0 L480 0 L480 560 L0 560 Z", "c": 0, "x": 479, "y": 267, "id": 0, "size": 16}, {"d": "M0 0 H480 V132 Q360 98 240 135 Q120 170 0 125 Z", "c": 1, "x": 134, "y": 0, "id": 1, "size": 16}, {"d": "M0 125 Q120 170 240 135 Q360 98 480 132 V240 Q360 215 240 245 Q120 275 0 240 Z", "c": 0, "x": 0, "y": 184, "id": 2, "size": 16}, {"d": "M318 115 A42 42 0 1 0 402 115 A42 42 0 1 0 318 115 Z", "c": 2, "x": 359, "y": 114, "id": 3, "size": 16}, {"d": "M0 300 Q85 190 190 310 Q290 183 480 300 V560 H0 Z", "c": 3, "x": 73, "y": 282, "id": 4, "size": 16}, {"d": "M0 360 Q150 250 270 350 Q375 275 480 350 V560 H0 Z", "c": 4, "x": 107, "y": 355, "id": 5, "size": 16}, {"d": "M0 440 Q150 360 280 440 Q380 375 480 430 V560 H0 Z", "c": 3, "x": 0, "y": 559, "id": 6, "size": 16}, {"d": "M260 383 Q205 422 280 461 Q335 492 270 560 H410 Q450 495 387 454 Q310 419 346 384 Z", "c": 8, "x": 348, "y": 559, "id": 7, "size": 16}, {"d": "M179 252 Q211 227 240 252 L274 402 Q236 428 152 402 Z", "c": 6, "x": 178, "y": 380, "id": 8, "size": 16}, {"d": "M195 250 Q165 274 142 321 L160 338 L206 287 Z", "c": 7, "x": 186, "y": 282, "id": 9, "size": 16}, {"d": "M238 251 Q265 267 289 304 L272 322 L230 289 Z", "c": 7, "x": 251, "y": 283, "id": 10, "size": 16}, {"d": "M180 225 A32 36 0 1 0 244 225 A32 36 0 1 0 180 225 Z", "c": 7, "x": 213, "y": 233, "id": 11, "size": 16}, {"d": "M180 220 Q176 179 213 180 Q250 182 246 221 Q230 200 214 202 Q198 213 180 220 Z", "c": 5, "x": 199, "y": 195, "id": 12, "size": 16}, {"d": "M206 270 L232 270 L248 397 L224 411 L200 402 Z", "c": 1, "x": 223, "y": 384, "id": 13, "size": 16}, {"d": "M291 420 L291 260 Q291 232 314 232 Q335 232 334 255 L324 255 Q323 242 314 242 Q303 242 303 260 V420 Z", "c": 5, "x": 297, "y": 253, "id": 14, "size": 8.1}, {"d": "M77 454 L87 454 L87 481 L77 481 Z", "c": 5, "x": 81, "y": 462, "id": 15, "size": 7}, {"d": "M103 454 L113 454 L113 481 L103 481 Z", "c": 5, "x": 108, "y": 463, "id": 16, "size": 7}, {"d": "M57 437 Q53 412 71 412 Q85 392 99 409 Q121 397 131 422 Q145 445 124 455 Q77 470 57 437 Z", "c": 6, "x": 87, "y": 431, "id": 17, "size": 16}, {"d": "M112 431 A16 13 0 1 0 144 431 A16 13 0 1 0 112 431 Z", "c": 7, "x": 127, "y": 430, "id": 18, "size": 16}, {"d": "M382 441 L392 441 L392 468 L382 468 Z", "c": 5, "x": 386, "y": 449, "id": 19, "size": 7}, {"d": "M408 441 L418 441 L418 468 L408 468 Z", "c": 5, "x": 413, "y": 450, "id": 20, "size": 7}, {"d": "M362 424 Q358 399 376 399 Q390 379 404 396 Q426 384 436 409 Q450 432 429 442 Q382 457 362 424 Z", "c": 6, "x": 392, "y": 418, "id": 21, "size": 16}, {"d": "M417 418 A16 13 0 1 0 449 418 A16 13 0 1 0 417 418 Z", "c": 7, "x": 432, "y": 417, "id": 22, "size": 16}, {"d": "M162 512 L172 512 L172 539 L162 539 Z", "c": 5, "x": 166, "y": 520, "id": 23, "size": 7}, {"d": "M188 512 L198 512 L198 539 L188 539 Z", "c": 5, "x": 193, "y": 521, "id": 24, "size": 7}, {"d": "M142 495 Q138 470 156 470 Q170 450 184 467 Q206 455 216 480 Q230 503 209 513 Q162 528 142 495 Z", "c": 6, "x": 172, "y": 489, "id": 25, "size": 16}, {"d": "M197 489 A16 13 0 1 0 229 489 A16 13 0 1 0 197 489 Z", "c": 7, "x": 212, "y": 488, "id": 26, "size": 16}]}, {"id": "nativity", "title": "A Saviour is born", "ref": "Luke 2:11", "verse": "For there is born to you today, in David’s city, a Saviour, who is Christ the Lord.", "source": "LUK02.htm", "palette": ["#26395b", "#41618d", "#f6d77a", "#b27848", "#eac496", "#7c9eae", "#af695d", "#eedbc0", "#795c4d"], "regions": [{"d": "M0 0 L480 0 L480 560 L0 560 Z", "c": 0, "x": 0, "y": 297, "id": 0, "size": 16}, {"d": "M0 0 H480 V180 L240 125 L0 180 Z", "c": 1, "x": 138, "y": 0, "id": 1, "size": 16}, {"d": "M240.0 26.0 L250.9 59.1 L284.0 70.0 L250.9 80.9 L240.0 114.0 L229.1 80.9 L196.0 70.0 L229.1 59.1 Z", "c": 2, "x": 239, "y": 69, "id": 2, "size": 16}, {"d": "M54.0 42.0 L57.2 51.8 L67.0 55.0 L57.2 58.2 L54.0 68.0 L50.8 58.2 L41.0 55.0 L50.8 51.8 Z", "c": 2, "x": 53, "y": 54, "id": 3, "size": 7}, {"d": "M405.0 39.0 L408.2 48.8 L418.0 52.0 L408.2 55.2 L405.0 65.0 L401.8 55.2 L392.0 52.0 L401.8 48.8 Z", "c": 2, "x": 404, "y": 51, "id": 4, "size": 7}, {"d": "M90.0 132.0 L93.2 141.8 L103.0 145.0 L93.2 148.2 L90.0 158.0 L86.8 148.2 L77.0 145.0 L86.8 141.8 Z", "c": 2, "x": 89, "y": 144, "id": 5, "size": 7}, {"d": "M390.0 131.0 L393.2 140.8 L403.0 144.0 L393.2 147.2 L390.0 157.0 L386.8 147.2 L377.0 144.0 L386.8 140.8 Z", "c": 2, "x": 389, "y": 143, "id": 6, "size": 7}, {"d": "M0 455 L480 455 L480 560 L0 560 Z", "c": 3, "x": 0, "y": 559, "id": 7, "size": 16}, {"d": "M59 252 L240 141 L421 252 L399 271 L240 181 L81 271 Z", "c": 8, "x": 239, "y": 163, "id": 8, "size": 16}, {"d": "M88 270 L240 181 L392 270 L392 455 L88 455 Z", "c": 4, "x": 243, "y": 265, "id": 9, "size": 16}, {"d": "M74 267 L92 267 L92 458 L74 458 Z", "c": 8, "x": 82, "y": 275, "id": 10, "size": 12.2}, {"d": "M388 267 L406 267 L406 458 L388 458 Z", "c": 8, "x": 396, "y": 275, "id": 11, "size": 12.2}, {"d": "M122 340 Q150 296 182 340 L207 438 H99 Z", "c": 5, "x": 152, "y": 390, "id": 12, "size": 16}, {"d": "M133 320 A22 27 0 1 0 177 320 A22 27 0 1 0 133 320 Z", "c": 4, "x": 153, "y": 326, "id": 13, "size": 16}, {"d": "M131 323 Q121 286 157 286 Q190 293 184 326 L170 309 L144 307 Z", "c": 5, "x": 158, "y": 297, "id": 14, "size": 14.1}, {"d": "M305 330 Q333 295 360 330 L380 438 H280 Z", "c": 6, "x": 331, "y": 396, "id": 15, "size": 16}, {"d": "M310 309 A23 28 0 1 0 356 309 A23 28 0 1 0 310 309 Z", "c": 4, "x": 333, "y": 317, "id": 16, "size": 16}, {"d": "M309 307 Q309 272 334 276 Q362 280 358 307 Q335 291 309 307 Z", "c": 8, "x": 329, "y": 287, "id": 17, "size": 16}, {"d": "M181 421 L299 421 L285 465 L195 465 Z", "c": 8, "x": 211, "y": 442, "id": 18, "size": 16}, {"d": "M201 465 L217 465 L203 500 L189 500 Z", "c": 3, "x": 206, "y": 471, "id": 19, "size": 9.5}, {"d": "M263 465 L279 465 L291 500 L277 500 Z", "c": 3, "x": 273, "y": 471, "id": 20, "size": 9.5}, {"d": "M181 421 L200 401 L219 411 L244 399 L263 410 L282 400 L299 421 Z", "c": 2, "x": 202, "y": 412, "id": 21, "size": 11.5}, {"d": "M229 383 Q263 370 281 398 L267 417 L221 411 Z", "c": 7, "x": 254, "y": 397, "id": 22, "size": 16}, {"d": "M200 390 A17 17 0 1 0 234 390 A17 17 0 1 0 200 390 Z", "c": 4, "x": 216, "y": 389, "id": 23, "size": 16}]}, {"id": "storm", "title": "Peace, be still", "ref": "Mark 4:39", "verse": "He awoke and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased and there was a great calm.", "source": "MRK04.htm", "palette": ["#3b5276", "#6e8baf", "#b0c7d4", "#f8daa0", "#377b8b", "#4e9caa", "#87583f", "#d1aa79", "#f2ead2"], "regions": [{"d": "M0 0 L480 0 L480 560 L0 560 Z", "c": 0, "x": 414, "y": 263, "id": 0, "size": 16}, {"d": "M0 0 H480 V132 Q360 98 240 135 Q120 170 0 125 Z", "c": 1, "x": 479, "y": 0, "id": 1, "size": 16}, {"d": "M0 125 Q120 170 240 135 Q360 98 480 132 V240 Q360 215 240 245 Q120 275 0 240 Z", "c": 2, "x": 0, "y": 184, "id": 2, "size": 16}, {"d": "M335 160 A45 45 0 1 0 425 160 A45 45 0 1 0 335 160 Z", "c": 3, "x": 379, "y": 159, "id": 3, "size": 16}, {"d": "M37 105 Q20 83 47 75 Q63 50 83 72 Q113 63 120 87 Q133 104 107 113 H47 Z", "c": 2, "x": 66, "y": 89, "id": 4, "size": 16}, {"d": "M252 100 Q235 78 262 70 Q278 45 298 67 Q328 58 335 82 Q348 99 322 108 H262 Z", "c": 1, "x": 281, "y": 84, "id": 5, "size": 16}, {"d": "M0 268 Q60 210 120 268 T240 268 T360 268 T480 268 V560 H0 Z", "c": 4, "x": 59, "y": 280, "id": 6, "size": 16}, {"d": "M0 350 Q60 295 120 350 T240 350 T360 350 T480 350 V560 H0 Z", "c": 5, "x": 419, "y": 422, "id": 7, "size": 16}, {"d": "M0 440 Q60 386 120 440 T240 440 T360 440 T480 440 V560 H0 Z", "c": 4, "x": 56, "y": 452, "id": 8, "size": 16}, {"d": "M0 518 Q60 464 120 518 T240 518 T360 518 T480 518 V560 H0 Z", "c": 5, "x": 59, "y": 559, "id": 9, "size": 16}, {"d": "M215 130 L215 328 L96 328 Z", "c": 8, "x": 172, "y": 285, "id": 10, "size": 16}, {"d": "M231 140 L338 328 L231 328 Z", "c": 7, "x": 269, "y": 285, "id": 11, "size": 16}, {"d": "M215 130 L231 130 L231 357 L215 357 Z", "c": 6, "x": 222, "y": 137, "id": 12, "size": 10.8}, {"d": "M77 352 L410 352 L348 425 L142 425 Z", "c": 6, "x": 150, "y": 406, "id": 13, "size": 16}, {"d": "M101 370 L388 370 L372 389 L119 389 Z", "c": 7, "x": 124, "y": 379, "id": 14, "size": 13.5}, {"d": "M309 282 Q330 266 348 285 L366 351 H297 Z", "c": 8, "x": 329, "y": 324, "id": 15, "size": 16}, {"d": "M312 263 A17 22 0 1 0 346 263 A17 22 0 1 0 312 263 Z", "c": 7, "x": 329, "y": 269, "id": 16, "size": 16}, {"d": "M313 260 Q309 239 329 238 Q350 237 348 263 Q335 250 313 260 Z", "c": 6, "x": 330, "y": 246, "id": 17, "size": 11.1}, {"d": "M342 285 L373 260 L381 269 L351 308 Z", "c": 7, "x": 355, "y": 286, "id": 18, "size": 12.4}]}, {"id": "tomb", "title": "He is risen", "ref": "Luke 24:6", "verse": "He isn’t here, but is risen.", "source": "LUK24.htm", "palette": ["#91b7c8", "#dfb6b2", "#f9d36f", "#b7c991", "#729770", "#a58c78", "#d0b8a0", "#384551", "#f7eee1"], "regions": [{"d": "M0 0 L480 0 L480 560 L0 560 Z", "c": 0, "x": 479, "y": 267, "id": 0, "size": 16}, {"d": "M0 0 H480 V132 Q360 98 240 135 Q120 170 0 125 Z", "c": 1, "x": 200, "y": 0, "id": 1, "size": 16}, {"d": "M0 125 Q120 170 240 135 Q360 98 480 132 V240 Q360 215 240 245 Q120 275 0 240 Z", "c": 2, "x": 0, "y": 184, "id": 2, "size": 16}, {"d": "M60 168 A50 50 0 1 0 160 168 A50 50 0 1 0 60 168 Z", "c": 2, "x": 109, "y": 167, "id": 3, "size": 16}, {"d": "M0 300 Q85 190 190 310 Q290 183 480 300 V560 H0 Z", "c": 4, "x": 73, "y": 282, "id": 4, "size": 16}, {"d": "M0 360 Q150 250 270 350 Q375 275 480 350 V560 H0 Z", "c": 3, "x": 107, "y": 355, "id": 5, "size": 16}, {"d": "M0 440 Q150 360 280 440 Q380 375 480 430 V560 H0 Z", "c": 4, "x": 121, "y": 427, "id": 6, "size": 16}, {"d": "M0 476 Q150 430 280 475 T480 475 V560 H0 Z", "c": 3, "x": 222, "y": 559, "id": 7, "size": 16}, {"d": "M152 457 L159 330 Q166 233 254 199 Q347 171 407 266 Q449 323 465 457 Z", "c": 5, "x": 383, "y": 310, "id": 8, "size": 16}, {"d": "M175 450 V325 Q175 255 247 240 Q318 227 340 302 L351 450 Z", "c": 6, "x": 259, "y": 262, "id": 9, "size": 16}, {"d": "M220 450 V333 Q220 286 264 286 Q309 286 309 333 V450 Z", "c": 7, "x": 264, "y": 341, "id": 10, "size": 16}, {"d": "M235 438 Q265 427 296 438 V450 H235 Z", "c": 8, "x": 260, "y": 441, "id": 11, "size": 12.2}, {"d": "M315 415 A61 61 0 1 0 437 415 A61 61 0 1 0 315 415 Z", "c": 6, "x": 344, "y": 402, "id": 12, "size": 16}, {"d": "M339 363 Q401 342 433 402 Q422 449 372 474 Q345 467 333 444 Q367 431 377 394 Z", "c": 5, "x": 402, "y": 406, "id": 13, "size": 16}, {"d": "M59 463 L67 463 L67 498 L59 498 Z", "c": 4, "x": 62, "y": 476, "id": 14, "size": 7}, {"d": "M51 458 A12 15 0 1 0 75 458 A12 15 0 1 0 51 458 Z", "c": 1, "x": 59, "y": 448, "id": 15, "size": 7}, {"d": "M57 458 A6 6 0 1 0 69 458 A6 6 0 1 0 57 458 Z", "c": 2, "x": 62, "y": 457, "id": 16, "size": 7}, {"d": "M121 501 L129 501 L129 536 L121 536 Z", "c": 4, "x": 124, "y": 514, "id": 17, "size": 7}, {"d": "M113 496 A12 15 0 1 0 137 496 A12 15 0 1 0 113 496 Z", "c": 1, "x": 124, "y": 506, "id": 18, "size": 7}, {"d": "M119 496 A6 6 0 1 0 131 496 A6 6 0 1 0 119 496 Z", "c": 2, "x": 124, "y": 495, "id": 19, "size": 7}, {"d": "M416 515 L424 515 L424 550 L416 550 Z", "c": 4, "x": 419, "y": 528, "id": 20, "size": 7}, {"d": "M408 510 A12 15 0 1 0 432 510 A12 15 0 1 0 408 510 Z", "c": 1, "x": 419, "y": 520, "id": 21, "size": 7}, {"d": "M414 510 A6 6 0 1 0 426 510 A6 6 0 1 0 414 510 Z", "c": 2, "x": 419, "y": 509, "id": 22, "size": 7}]}];
+const $=id=>document.getElementById(id);
+const key='colours-of-scripture-v1';
+let saved={},current=null,selected=0,history=[],zoom=1,hinted=null,storageOK=true;
+function clean(value){const result={};if(!value||typeof value!=='object'||Array.isArray(value))throw Error('Invalid progress file');for(const p of pages){if(Array.isArray(value[p.id]))result[p.id]=[...new Set(value[p.id].filter(x=>Number.isInteger(x)&&p.regions.some(r=>r.id===x)))];}return result}
+try{saved=clean(JSON.parse(localStorage.getItem(key)||'{}'))}catch(e){storageOK=false;$('storage-msg').textContent='Local storage unavailable — export progress to keep it.';$('storage-msg').className='storage-warning'}
+function persist(){try{localStorage.setItem(key,JSON.stringify(saved))}catch(e){storageOK=false;$('storage-msg').textContent='Local storage unavailable — export progress to keep it.';$('storage-msg').className='storage-warning'}}
+function filled(p){return saved[p.id]||(saved[p.id]=[])}
+function pct(p){return Math.round(filled(p).length/p.regions.length*100)}
+function svg(p,mode){const f=filled(p);const art=p.regions.map(r=>{let done=f.includes(r.id),painted=mode==='preview'||done,active=mode==='play';return '<path d="'+r.d+'" fill="'+(painted?p.palette[r.c]:'#fffdf7')+'" stroke="#404744" stroke-width="1.7" stroke-linejoin="round"'+(active?' class="region'+(!done&&selected===r.c?' available':'')+(!done&&hinted===r.id?' hint':'')+'" data-region="'+r.id+'" tabindex="0" role="button" aria-label="Region '+(r.id+1)+', colour '+(r.c+1)+(done?', painted':'')+'"':'')+'/>'}).join('');const labels=mode==='play'?p.regions.filter(r=>!f.includes(r.id)).map(r=>'<text class="number" x="'+r.x+'" y="'+r.y+'" font-size="'+r.size+'">'+(r.c+1)+'</text>').join(''):'';return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" '+(mode==='play'?'id="canvas" role="group" aria-label="Numbered colouring picture"':'aria-hidden="true"')+'>'+art+labels+'</svg>'}
+function gallery(){ $('hero-art').innerHTML=svg(pages[0],'preview');$('library-count').textContent=pages.length+' pictures · '+pages.filter(p=>pct(p)===100).length+' complete';$('gallery').innerHTML=pages.map(p=>'<button class="tile" data-page="'+p.id+'">'+svg(p,'preview')+'<div class="tile-copy"><h3>'+p.title+'</h3><div class="meta"><span>'+p.ref+'</span><span>'+pct(p)+'%</span></div><div class="progress"><span style="width:'+pct(p)+'%"></span></div></div></button>').join('')}
+function openPage(id){current=pages.find(p=>p.id===id);if(!current)return;history=[];zoom=1;hinted=null;selected=current.regions.find(r=>!filled(current).includes(r.id))?.c??0;$('library').classList.add('hidden');$('studio').classList.remove('hidden');$('ref').textContent=current.ref;$('title').textContent=current.title;$('verse').textContent=current.verse;$('source').textContent='https://ebible.org/engwebpb/'+current.source;$('scene-index').textContent=(pages.indexOf(current)+1)+' of '+pages.length;render();say('Choose a colour and tap a matching number.');window.scrollTo(0,0)}
+function say(s){$('status').textContent=s}
+function render(){if(!current)return;const f=filled(current),n=current.regions.length;const old=$('canvaswrap');const left=old.scrollLeft,top=old.scrollTop;$('drawing').innerHTML=svg(current,'play');sizeCanvas();old.scrollLeft=left;old.scrollTop=top;$('palette').innerHTML=current.palette.map((colour,i)=>{const left=current.regions.filter(r=>r.c===i&&!f.includes(r.id)).length;return '<button class="swatch'+(i===selected?' selected':'')+'" data-colour="'+i+'" aria-pressed="'+(i===selected)+'" aria-label="Colour '+(i+1)+', '+left+' regions remaining"><span class="dot" style="background:'+colour+'">'+(i+1)+'</span><small>'+(left?left+' left':'✓ done')+'</small></button>'}).join('');$('progress-label').textContent=f.length+' / '+n+' ('+pct(current)+'%)';$('progress-bar').style.width=pct(current)+'%';$('complete').classList.toggle('hidden',f.length!==n);$('undo').disabled=!history.length;$('hint').disabled=f.length===n;$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=3;$('zoom').textContent=Math.round(zoom*100)+'%'}
+function sizeCanvas(){const c=$('canvas');if(!c)return;const w=$('canvaswrap');const fit=Math.max(100,Math.min(w.clientWidth-20,(w.clientHeight-20)*480/560));c.style.width=fit*zoom+'px'}
+function paint(id){const r=current?.regions.find(r=>r.id===id);if(!r)return;if(filled(current).includes(id)){say('That region is already coloured.');return}if(r.c!==selected){say('This region needs colour '+(r.c+1)+'.');return}filled(current).push(id);history.push(id);hinted=null;persist();let next=current.regions.find(r=>!filled(current).includes(r.id)&&r.c===selected);if(!next){next=current.regions.find(r=>!filled(current).includes(r.id));if(next)selected=next.c}render();say(next?'Beautiful! Keep going.':'Picture complete!')}
+function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('gallery').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)openPage(b.dataset.page)});
+$('drawing').addEventListener('click',e=>{const r=e.target.closest('[data-region]');if(r)paint(Number(r.dataset.region))});
+$('drawing').addEventListener('keydown',e=>{const r=e.target.closest('[data-region]');if(r&&['Enter',' '].includes(e.key)){e.preventDefault();paint(Number(r.dataset.region))}});
+$('palette').addEventListener('click',e=>{const b=e.target.closest('[data-colour]');if(b){selected=Number(b.dataset.colour);hinted=null;render();say('Colour '+(selected+1)+' selected.')}});
+$('back').onclick=()=>{current=null;$('studio').classList.add('hidden');$('library').classList.remove('hidden');gallery();window.scrollTo(0,0)};
+$('undo').onclick=()=>{if(!history.length)return;const id=history.pop();saved[current.id]=filled(current).filter(x=>x!==id);selected=current.regions.find(r=>r.id===id).c;hinted=null;persist();render();say('Last colour undone.')};
+$('hint').onclick=()=>{let r=current.regions.find(r=>r.c===selected&&!filled(current).includes(r.id))||current.regions.find(r=>!filled(current).includes(r.id));if(!r)return;selected=r.c;hinted=r.id;render();let el=$('canvas').querySelector('[data-region="'+r.id+'"]');el.scrollIntoView({block:'nearest',inline:'nearest'});say('Look for the gold outline: colour '+(r.c+1)+'.')};
+$('minus').onclick=()=>{zoom=Math.max(1,zoom-.5);render()};$('plus').onclick=()=>{zoom=Math.min(3,zoom+.5);render()};$('zoom').onclick=()=>{zoom=1;render()};window.addEventListener('resize',sizeCanvas);
+$('reset').onclick=()=>{if(confirm('Reset this picture? This clears its saved colouring.')){saved[current.id]=[];history=[];hinted=null;selected=current.regions[0].c;persist();render();say('Picture reset.')}};
+$('export-art').onclick=()=>download(current.id+'.svg',svg(current,'export'),'image/svg+xml');
+$('save-progress').onclick=()=>download('colours-of-scripture-progress.json',JSON.stringify({format:'colours-of-scripture-v1',progress:saved},null,2),'application/json');
+$('load-progress').onclick=()=>$('file').click();
+$('file').onchange=async e=>{const file=e.target.files[0];e.target.value='';if(!file)return;try{if(file.size>1000000)throw Error('File too large');const data=JSON.parse(await file.text());if(data.format!=='colours-of-scripture-v1')throw Error('Wrong file format');const next=clean(data.progress);if(!confirm('Replace your saved colouring progress with this file?'))return;saved=next;persist();history=[];hinted=null;if(current)render();else gallery();alert('Progress restored.')}catch(err){alert('Unable to import progress: '+err.message)}};
+$('about').onclick=()=>$('about-dialog').showModal();$('close-about').onclick=()=>$('about-dialog').close();
+gallery();
+</script>
+</body>
+</html>
+<!--
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
+
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
+
+                            Preamble
+
+  The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+  The licenses for most software and other practical works are designed
+to take away your freedom to share and change the works.  By contrast,
+the GNU General Public License is intended to guarantee your freedom to
+share and change all versions of a program--to make sure it remains free
+software for all its users.  We, the Free Software Foundation, use the
+GNU General Public License for most of our software; it applies also to
+any other work released this way by its authors.  You can apply it to
+your programs, too.
+
+  When we speak of free software, we are referring to freedom, not
+price.  Our General Public Licenses are designed to make sure that you
+have the freedom to distribute copies of free software (and charge for
+them if you wish), that you receive source code or can get it if you
+want it, that you can change the software or use pieces of it in new
+free programs, and that you know you can do these things.
+
+  To protect your rights, we need to prevent others from denying you
+these rights or asking you to surrender the rights.  Therefore, you have
+certain responsibilities if you distribute copies of the software, or if
+you modify it: responsibilities to respect the freedom of others.
+
+  For example, if you distribute copies of such a program, whether
+gratis or for a fee, you must pass on to the recipients the same
+freedoms that you received.  You must make sure that they, too, receive
+or can get the source code.  And you must show them these terms so they
+know their rights.
+
+  Developers that use the GNU GPL protect your rights with two steps:
+(1) assert copyright on the software, and (2) offer you this License
+giving you legal permission to copy, distribute and/or modify it.
+
+  For the developers' and authors' protection, the GPL clearly explains
+that there is no warranty for this free software.  For both users' and
+authors' sake, the GPL requires that modified versions be marked as
+changed, so that their problems will not be attributed erroneously to
+authors of previous versions.
+
+  Some devices are designed to deny users access to install or run
+modified versions of the software inside them, although the manufacturer
+can do so.  This is fundamentally incompatible with the aim of
+protecting users' freedom to change the software.  The systematic
+pattern of such abuse occurs in the area of products for individuals to
+use, which is precisely where it is most unacceptable.  Therefore, we
+have designed this version of the GPL to prohibit the practice for those
+products.  If such problems arise substantially in other domains, we
+stand ready to extend this provision to those domains in future versions
+of the GPL, as needed to protect the freedom of users.
+
+  Finally, every program is threatened constantly by software patents.
+States should not allow patents to restrict development and use of
+software on general-purpose computers, but in those that do, we wish to
+avoid the special danger that patents applied to a free program could
+make it effectively proprietary.  To prevent this, the GPL assures that
+patents cannot be used to render the program non-free.
+
+  The precise terms and conditions for copying, distribution and
+modification follow.
+
+                       TERMS AND CONDITIONS
+
+  0. Definitions.
+
+  "This License" refers to version 3 of the GNU General Public License.
+
+  "Copyright" also means copyright-like laws that apply to other kinds of
+works, such as semiconductor masks.
+
+  "The Program" refers to any copyrightable work licensed under this
+License.  Each licensee is addressed as "you".  "Licensees" and
+"recipients" may be individuals or organizations.
+
+  To "modify" a work means to copy from or adapt all or part of the work
+in a fashion requiring copyright permission, other than the making of an
+exact copy.  The resulting work is called a "modified version" of the
+earlier work or a work "based on" the earlier work.
+
+  A "covered work" means either the unmodified Program or a work based
+on the Program.
+
+  To "propagate" a work means to do anything with it that, without
+permission, would make you directly or secondarily liable for
+infringement under applicable copyright law, except executing it on a
+computer or modifying a private copy.  Propagation includes copying,
+distribution (with or without modification), making available to the
+public, and in some countries other activities as well.
+
+  To "convey" a work means any kind of propagation that enables other
+parties to make or receive copies.  Mere interaction with a user through
+a computer network, with no transfer of a copy, is not conveying.
+
+  An interactive user interface displays "Appropriate Legal Notices"
+to the extent that it includes a convenient and prominently visible
+feature that (1) displays an appropriate copyright notice, and (2)
+tells the user that there is no warranty for the work (except to the
+extent that warranties are provided), that licensees may convey the
+work under this License, and how to view a copy of this License.  If
+the interface presents a list of user commands or options, such as a
+menu, a prominent item in the list meets this criterion.
+
+  1. Source Code.
+
+  The "source code" for a work means the preferred form of the work
+for making modifications to it.  "Object code" means any non-source
+form of a work.
+
+  A "Standard Interface" means an interface that either is an official
+standard defined by a recognized standards body, or, in the case of
+interfaces specified for a particular programming language, one that
+is widely used among developers working in that language.
+
+  The "System Libraries" of an executable work include anything, other
+than the work as a whole, that (a) is included in the normal form of
+packaging a Major Component, but which is not part of that Major
+Component, and (b) serves only to enable use of the work with that
+Major Component, or to implement a Standard Interface for which an
+implementation is available to the public in source code form.  A
+"Major Component", in this context, means a major essential component
+(kernel, window system, and so on) of the specific operating system
+(if any) on which the executable work runs, or a compiler used to
+produce the work, or an object code interpreter used to run it.
+
+  The "Corresponding Source" for a work in object code form means all
+the source code needed to generate, install, and (for an executable
+work) run the object code and to modify the work, including scripts to
+control those activities.  However, it does not include the work's
+System Libraries, or general-purpose tools or generally available free
+programs which are used unmodified in performing those activities but
+which are not part of the work.  For example, Corresponding Source
+includes interface definition files associated with source files for
+the work, and the source code for shared libraries and dynamically
+linked subprograms that the work is specifically designed to require,
+such as by intimate data communication or control flow between those
+subprograms and other parts of the work.
+
+  The Corresponding Source need not include anything that users
+can regenerate automatically from other parts of the Corresponding
+Source.
+
+  The Corresponding Source for a work in source code form is that
+same work.
+
+  2. Basic Permissions.
+
+  All rights granted under this License are granted for the term of
+copyright on the Program, and are irrevocable provided the stated
+conditions are met.  This License explicitly affirms your unlimited
+permission to run the unmodified Program.  The output from running a
+covered work is covered by this License only if the output, given its
+content, constitutes a covered work.  This License acknowledges your
+rights of fair use or other equivalent, as provided by copyright law.
+
+  You may make, run and propagate covered works that you do not
+convey, without conditions so long as your license otherwise remains
+in force.  You may convey covered works to others for the sole purpose
+of having them make modifications exclusively for you, or provide you
+with facilities for running those works, provided that you comply with
+the terms of this License in conveying all material for which you do
+not control copyright.  Those thus making or running the covered works
+for you must do so exclusively on your behalf, under your direction
+and control, on terms that prohibit them from making any copies of
+your copyrighted material outside their relationship with you.
+
+  Conveying under any other circumstances is permitted solely under
+the conditions stated below.  Sublicensing is not allowed; section 10
+makes it unnecessary.
+
+  3. Protecting Users' Legal Rights From Anti-Circumvention Law.
+
+  No covered work shall be deemed part of an effective technological
+measure under any applicable law fulfilling obligations under article
+11 of the WIPO copyright treaty adopted on 20 December 1996, or
+similar laws prohibiting or restricting circumvention of such
+measures.
+
+  When you convey a covered work, you waive any legal power to forbid
+circumvention of technological measures to the extent such circumvention
+is effected by exercising rights under this License with respect to
+the covered work, and you disclaim any intention to limit operation or
+modification of the work as a means of enforcing, against the work's
+users, your or third parties' legal rights to forbid circumvention of
+technological measures.
+
+  4. Conveying Verbatim Copies.
+
+  You may convey verbatim copies of the Program's source code as you
+receive it, in any medium, provided that you conspicuously and
+appropriately publish on each copy an appropriate copyright notice;
+keep intact all notices stating that this License and any
+non-permissive terms added in accord with section 7 apply to the code;
+keep intact all notices of the absence of any warranty; and give all
+recipients a copy of this License along with the Program.
+
+  You may charge any price or no price for each copy that you convey,
+and you may offer support or warranty protection for a fee.
+
+  5. Conveying Modified Source Versions.
+
+  You may convey a work based on the Program, or the modifications to
+produce it from the Program, in the form of source code under the
+terms of section 4, provided that you also meet all of these conditions:
+
+    a) The work must carry prominent notices stating that you modified
+    it, and giving a relevant date.
+
+    b) The work must carry prominent notices stating that it is
+    released under this License and any conditions added under section
+    7.  This requirement modifies the requirement in section 4 to
+    "keep intact all notices".
+
+    c) You must license the entire work, as a whole, under this
+    License to anyone who comes into possession of a copy.  This
+    License will therefore apply, along with any applicable section 7
+    additional terms, to the whole of the work, and all its parts,
+    regardless of how they are packaged.  This License gives no
+    permission to license the work in any other way, but it does not
+    invalidate such permission if you have separately received it.
+
+    d) If the work has interactive user interfaces, each must display
+    Appropriate Legal Notices; however, if the Program has interactive
+    interfaces that do not display Appropriate Legal Notices, your
+    work need not make them do so.
+
+  A compilation of a covered work with other separate and independent
+works, which are not by their nature extensions of the covered work,
+and which are not combined with it such as to form a larger program,
+in or on a volume of a storage or distribution medium, is called an
+"aggregate" if the compilation and its resulting copyright are not
+used to limit the access or legal rights of the compilation's users
+beyond what the individual works permit.  Inclusion of a covered work
+in an aggregate does not cause this License to apply to the other
+parts of the aggregate.
+
+  6. Conveying Non-Source Forms.
+
+  You may convey a covered work in object code form under the terms
+of sections 4 and 5, provided that you also convey the
+machine-readable Corresponding Source under the terms of this License,
+in one of these ways:
+
+    a) Convey the object code in, or embodied in, a physical product
+    (including a physical distribution medium), accompanied by the
+    Corresponding Source fixed on a durable physical medium
+    customarily used for software interchange.
+
+    b) Convey the object code in, or embodied in, a physical product
+    (including a physical distribution medium), accompanied by a
+    written offer, valid for at least three years and valid for as
+    long as you offer spare parts or customer support for that product
+    model, to give anyone who possesses the object code either (1) a
+    copy of the Corresponding Source for all the software in the
+    product that is covered by this License, on a durable physical
+    medium customarily used for software interchange, for a price no
+    more than your reasonable cost of physically performing this
+    conveying of source, or (2) access to copy the
+    Corresponding Source from a network server at no charge.
+
+    c) Convey individual copies of the object code with a copy of the
+    written offer to provide the Corresponding Source.  This
+    alternative is allowed only occasionally and noncommercially, and
+    only if you received the object code with such an offer, in accord
+    with subsection 6b.
+
+    d) Convey the object code by offering access from a designated
+    place (gratis or for a charge), and offer equivalent access to the
+    Corresponding Source in the same way through the same place at no
+    further charge.  You need not require recipients to copy the
+    Corresponding Source along with the object code.  If the place to
+    copy the object code is a network server, the Corresponding Source
+    may be on a different server (operated by you or a third party)
+    that supports equivalent copying facilities, provided you maintain
+    clear directions next to the object code saying where to find the
+    Corresponding Source.  Regardless of what server hosts the
+    Corresponding Source, you remain obligated to ensure that it is
+    available for as long as needed to satisfy these requirements.
+
+    e) Convey the object code using peer-to-peer transmission, provided
+    you inform other peers where the object code and Corresponding
+    Source of the work are being offered to the general public at no
+    charge under subsection 6d.
+
+  A separable portion of the object code, whose source code is excluded
+from the Corresponding Source as a System Library, need not be
+included in conveying the object code work.
+
+  A "User Product" is either (1) a "consumer product", which means any
+tangible personal property which is normally used for personal, family,
+or household purposes, or (2) anything designed or sold for incorporation
+into a dwelling.  In determining whether a product is a consumer product,
+doubtful cases shall be resolved in favor of coverage.  For a particular
+product received by a particular user, "normally used" refers to a
+typical or common use of that class of product, regardless of the status
+of the particular user or of the way in which the particular user
+actually uses, or expects or is expected to use, the product.  A product
+is a consumer product regardless of whether the product has substantial
+commercial, industrial or non-consumer uses, unless such uses represent
+the only significant mode of use of the product.
+
+  "Installation Information" for a User Product means any methods,
+procedures, authorization keys, or other information required to install
+and execute modified versions of a covered work in that User Product from
+a modified version of its Corresponding Source.  The information must
+suffice to ensure that the continued functioning of the modified object
+code is in no case prevented or interfered with solely because
+modification has been made.
+
+  If you convey an object code work under this section in, or with, or
+specifically for use in, a User Product, and the conveying occurs as
+part of a transaction in which the right of possession and use of the
+User Product is transferred to the recipient in perpetuity or for a
+fixed term (regardless of how the transaction is characterized), the
+Corresponding Source conveyed under this section must be accompanied
+by the Installation Information.  But this requirement does not apply
+if neither you nor any third party retains the ability to install
+modified object code on the User Product (for example, the work has
+been installed in ROM).
+
+  The requirement to provide Installation Information does not include a
+requirement to continue to provide support service, warranty, or updates
+for a work that has been modified or installed by the recipient, or for
+the User Product in which it has been modified or installed.  Access to a
+network may be denied when the modification itself materially and
+adversely affects the operation of the network or violates the rules and
+protocols for communication across the network.
+
+  Corresponding Source conveyed, and Installation Information provided,
+in accord with this section must be in a format that is publicly
+documented (and with an implementation available to the public in
+source code form), and must require no special password or key for
+unpacking, reading or copying.
+
+  7. Additional Terms.
+
+  "Additional permissions" are terms that supplement the terms of this
+License by making exceptions from one or more of its conditions.
+Additional permissions that are applicable to the entire Program shall
+be treated as though they were included in this License, to the extent
+that they are valid under applicable law.  If additional permissions
+apply only to part of the Program, that part may be used separately
+under those permissions, but the entire Program remains governed by
+this License without regard to the additional permissions.
+
+  When you convey a copy of a covered work, you may at your option
+remove any additional permissions from that copy, or from any part of
+it.  (Additional permissions may be written to require their own
+removal in certain cases when you modify the work.)  You may place
+additional permissions on material, added by you to a covered work,
+for which you have or can give appropriate copyright permission.
+
+  Notwithstanding any other provision of this License, for material you
+add to a covered work, you may (if authorized by the copyright holders of
+that material) supplement the terms of this License with terms:
+
+    a) Disclaiming warranty or limiting liability differently from the
+    terms of sections 15 and 16 of this License; or
+
+    b) Requiring preservation of specified reasonable legal notices or
+    author attributions in that material or in the Appropriate Legal
+    Notices displayed by works containing it; or
+
+    c) Prohibiting misrepresentation of the origin of that material, or
+    requiring that modified versions of such material be marked in
+    reasonable ways as different from the original version; or
+
+    d) Limiting the use for publicity purposes of names of licensors or
+    authors of the material; or
+
+    e) Declining to grant rights under trademark law for use of some
+    trade names, trademarks, or service marks; or
+
+    f) Requiring indemnification of licensors and authors of that
+    material by anyone who conveys the material (or modified versions of
+    it) with contractual assumptions of liability to the recipient, for
+    any liability that these contractual assumptions directly impose on
+    those licensors and authors.
+
+  All other non-permissive additional terms are considered "further
+restrictions" within the meaning of section 10.  If the Program as you
+received it, or any part of it, contains a notice stating that it is
+governed by this License along with a term that is a further
+restriction, you may remove that term.  If a license document contains
+a further restriction but permits relicensing or conveying under this
+License, you may add to a covered work material governed by the terms
+of that license document, provided that the further restriction does
+not survive such relicensing or conveying.
+
+  If you add terms to a covered work in accord with this section, you
+must place, in the relevant source files, a statement of the
+additional terms that apply to those files, or a notice indicating
+where to find the applicable terms.
+
+  Additional terms, permissive or non-permissive, may be stated in the
+form of a separately written license, or stated as exceptions;
+the above requirements apply either way.
+
+  8. Termination.
+
+  You may not propagate or modify a covered work except as expressly
+provided under this License.  Any attempt otherwise to propagate or
+modify it is void, and will automatically terminate your rights under
+this License (including any patent licenses granted under the third
+paragraph of section 11).
+
+  However, if you cease all violation of this License, then your
+license from a particular copyright holder is reinstated (a)
+provisionally, unless and until the copyright holder explicitly and
+finally terminates your license, and (b) permanently, if the copyright
+holder fails to notify you of the violation by some reasonable means
+prior to 60 days after the cessation.
+
+  Moreover, your license from a particular copyright holder is
+reinstated permanently if the copyright holder notifies you of the
+violation by some reasonable means, this is the first time you have
+received notice of violation of this License (for any work) from that
+copyright holder, and you cure the violation prior to 30 days after
+your receipt of the notice.
+
+  Termination of your rights under this section does not terminate the
+licenses of parties who have received copies or rights from you under
+this License.  If your rights have been terminated and not permanently
+reinstated, you do not qualify to receive new licenses for the same
+material under section 10.
+
+  9. Acceptance Not Required for Having Copies.
+
+  You are not required to accept this License in order to receive or
+run a copy of the Program.  Ancillary propagation of a covered work
+occurring solely as a consequence of using peer-to-peer transmission
+to receive a copy likewise does not require acceptance.  However,
+nothing other than this License grants you permission to propagate or
+modify any covered work.  These actions infringe copyright if you do
+not accept this License.  Therefore, by modifying or propagating a
+covered work, you indicate your acceptance of this License to do so.
+
+  10. Automatic Licensing of Downstream Recipients.
+
+  Each time you convey a covered work, the recipient automatically
+receives a license from the original licensors, to run, modify and
+propagate that work, subject to this License.  You are not responsible
+for enforcing compliance by third parties with this License.
+
+  An "entity transaction" is a transaction transferring control of an
+organization, or substantially all assets of one, or subdividing an
+organization, or merging organizations.  If propagation of a covered
+work results from an entity transaction, each party to that
+transaction who receives a copy of the work also receives whatever
+licenses to the work the party's predecessor in interest had or could
+give under the previous paragraph, plus a right to possession of the
+Corresponding Source of the work from the predecessor in interest, if
+the predecessor has it or can get it with reasonable efforts.
+
+  You may not impose any further restrictions on the exercise of the
+rights granted or affirmed under this License.  For example, you may
+not impose a license fee, royalty, or other charge for exercise of
+rights granted under this License, and you may not initiate litigation
+(including a cross-claim or counterclaim in a lawsuit) alleging that
+any patent claim is infringed by making, using, selling, offering for
+sale, or importing the Program or any portion of it.
+
+  11. Patents.
+
+  A "contributor" is a copyright holder who authorizes use under this
+License of the Program or a work on which the Program is based.  The
+work thus licensed is called the contributor's "contributor version".
+
+  A contributor's "essential patent claims" are all patent claims
+owned or controlled by the contributor, whether already acquired or
+hereafter acquired, that would be infringed by some manner, permitted
+by this License, of making, using, or selling its contributor version,
+but do not include claims that would be infringed only as a
+consequence of further modification of the contributor version.  For
+purposes of this definition, "control" includes the right to grant
+patent sublicenses in a manner consistent with the requirements of
+this License.
+
+  Each contributor grants you a non-exclusive, worldwide, royalty-free
+patent license under the contributor's essential patent claims, to
+make, use, sell, offer for sale, import and otherwise run, modify and
+propagate the contents of its contributor version.
+
+  In the following three paragraphs, a "patent license" is any express
+agreement or commitment, however denominated, not to enforce a patent
+(such as an express permission to practice a patent or covenant not to
+sue for patent infringement).  To "grant" such a patent license to a
+party means to make such an agreement or commitment not to enforce a
+patent against the party.
+
+  If you convey a covered work, knowingly relying on a patent license,
+and the Corresponding Source of the work is not available for anyone
+to copy, free of charge and under the terms of this License, through a
+publicly available network server or other readily accessible means,
+then you must either (1) cause the Corresponding Source to be so
+available, or (2) arrange to deprive yourself of the benefit of the
+patent license for this particular work, or (3) arrange, in a manner
+consistent with the requirements of this License, to extend the patent
+license to downstream recipients.  "Knowingly relying" means you have
+actual knowledge that, but for the patent license, your conveying the
+covered work in a country, or your recipient's use of the covered work
+in a country, would infringe one or more identifiable patents in that
+country that you have reason to believe are valid.
+
+  If, pursuant to or in connection with a single transaction or
+arrangement, you convey, or propagate by procuring conveyance of, a
+covered work, and grant a patent license to some of the parties
+receiving the covered work authorizing them to use, propagate, modify
+or convey a specific copy of the covered work, then the patent license
+you grant is automatically extended to all recipients of the covered
+work and works based on it.
+
+  A patent license is "discriminatory" if it does not include within
+the scope of its coverage, prohibits the exercise of, or is
+conditioned on the non-exercise of one or more of the rights that are
+specifically granted under this License.  You may not convey a covered
+work if you are a party to an arrangement with a third party that is
+in the business of distributing software, under which you make payment
+to the third party based on the extent of your activity of conveying
+the work, and under which the third party grants, to any of the
+parties who would receive the covered work from you, a discriminatory
+patent license (a) in connection with copies of the covered work
+conveyed by you (or copies made from those copies), or (b) primarily
+for and in connection with specific products or compilations that
+contain the covered work, unless you entered into that arrangement,
+or that patent license was granted, prior to 28 March 2007.
+
+  Nothing in this License shall be construed as excluding or limiting
+any implied license or other defenses to infringement that may
+otherwise be available to you under applicable patent law.
+
+  12. No Surrender of Others' Freedom.
+
+  If conditions are imposed on you (whether by court order, agreement or
+otherwise) that contradict the conditions of this License, they do not
+excuse you from the conditions of this License.  If you cannot convey a
+covered work so as to satisfy simultaneously your obligations under this
+License and any other pertinent obligations, then as a consequence you may
+not convey it at all.  For example, if you agree to terms that obligate you
+to collect a royalty for further conveying from those to whom you convey
+the Program, the only way you could satisfy both those terms and this
+License would be to refrain entirely from conveying the Program.
+
+  13. Use with the GNU Affero General Public License.
+
+  Notwithstanding any other provision of this License, you have
+permission to link or combine any covered work with a work licensed
+under version 3 of the GNU Affero General Public License into a single
+combined work, and to convey the resulting work.  The terms of this
+License will continue to apply to the part which is the covered work,
+but the special requirements of the GNU Affero General Public License,
+section 13, concerning interaction through a network will apply to the
+combination as such.
+
+  14. Revised Versions of this License.
+
+  The Free Software Foundation may publish revised and/or new versions of
+the GNU General Public License from time to time.  Such new versions will
+be similar in spirit to the present version, but may differ in detail to
+address new problems or concerns.
+
+  Each version is given a distinguishing version number.  If the
+Program specifies that a certain numbered version of the GNU General
+Public License "or any later version" applies to it, you have the
+option of following the terms and conditions either of that numbered
+version or of any later version published by the Free Software
+Foundation.  If the Program does not specify a version number of the
+GNU General Public License, you may choose any version ever published
+by the Free Software Foundation.
+
+  If the Program specifies that a proxy can decide which future
+versions of the GNU General Public License can be used, that proxy's
+public statement of acceptance of a version permanently authorizes you
+to choose that version for the Program.
+
+  Later license versions may give you additional or different
+permissions.  However, no additional obligations are imposed on any
+author or copyright holder as a result of your choosing to follow a
+later version.
+
+  15. Disclaimer of Warranty.
+
+  THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
+APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
+OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM
+IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+  16. Limitation of Liability.
+
+  IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
+WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS
+THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
+GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE
+USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF
+DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD
+PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),
+EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGES.
+
+  17. Interpretation of Sections 15 and 16.
+
+  If the disclaimer of warranty and limitation of liability provided
+above cannot be given local legal effect according to their terms,
+reviewing courts shall apply local law that most closely approximates
+an absolute waiver of all civil liability in connection with the
+Program, unless a warranty or assumption of liability accompanies a
+copy of the Program in return for a fee.
+
+                     END OF TERMS AND CONDITIONS
+
+            How to Apply These Terms to Your New Programs
+
+  If you develop a new program, and you want it to be of the greatest
+possible use to the public, the best way to achieve this is to make it
+free software which everyone can redistribute and change under these terms.
+
+  To do so, attach the following notices to the program.  It is safest
+to attach them to the start of each source file to most effectively
+state the exclusion of warranty; and each file should have at least
+the "copyright" line and a pointer to where the full notice is found.
+
+    <one line to give the program's name and a brief idea of what it does.>
+    Copyright (C) <year>  <name of author>
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+Also add information on how to contact you by electronic and paper mail.
+
+  If the program does terminal interaction, make it output a short
+notice like this when it starts in an interactive mode:
+
+    <program>  Copyright (C) <year>  <name of author>
+    This program comes with ABSOLUTELY NO WARRANTY; for details type `show w'.
+    This is free software, and you are welcome to redistribute it
+    under certain conditions; type `show c' for details.
+
+The hypothetical commands `show w' and `show c' should show the appropriate
+parts of the General Public License.  Of course, your program's commands
+might be different; for a GUI interface, you would use an "about box".
+
+  You should also get your employer (if you work as a programmer) or school,
+if any, to sign a "copyright disclaimer" for the program, if necessary.
+For more information on this, and how to apply and follow the GNU GPL, see
+<https://www.gnu.org/licenses/>.
+
+  The GNU General Public License does not permit incorporating your program
+into proprietary programs.  If your program is a subroutine library, you
+may consider it more useful to permit linking proprietary applications with
+the library.  If this is what you want to do, use the GNU Lesser General
+Public License instead of this License.  But first, please read
+<https://www.gnu.org/licenses/why-not-lgpl.html>.
+
+-->
