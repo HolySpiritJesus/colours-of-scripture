@@ -1,3 +1,12 @@
+# v0.6.0 — Eleven new illustrations
+
+- 11 original CC0 numbered SVG pictures; **48 illustrations and 7,492 interactive regions** total.
+- 2,088 new regions with independent page IDs. All 37 prior picture objects, data and saved region IDs are unchanged.
+- Themes: servant King, hope in Jesus, seeking Jesus first, love, Jesus and the world, Bethlehem, provision, two autumn and two winter cross compositions.
+- Faithful public-domain WEB British Edition Scripture and cited chapter provenance. The two repeated thematic references each receive a distinct composition.
+- Offline HTML, SVGs, generator, manifest, GPL/CC0 licences included. No ads, accounts, application tracking or external runtime assets.
+- Automated logical and geometry checks; physical-device testing remains outstanding.
+
 # v0.5.0 — 24 new illustrations
 
 - 24 original CC0 numbered SVG pictures; **37 illustrations and 5,404 interactive regions** total.

@@ -76,3 +76,21 @@ Five original vector scenes, composed from general biblical themes only; origina
 | Mary and Jesus at Bethlehem | Luke 2:19 | https://ebible.org/engwebpb/LUK02.htm | 153 |
 | Butterflies and the Cross of Renewal | 2 Corinthians 5:17 | https://ebible.org/engwebpb/2CO05.htm | 171 |
 | Christmas and New Year Blessings | Luke 2:11 | https://ebible.org/engwebpb/LUK02.htm | 177 |
+
+## v0.6.0 additions
+
+Eleven independently composed vector scenes, CC0-1.0 to the extent legally possible, following general biblical themes from eleven privately supplied screenshots (including two pairs of repeated motifs). The reference screenshots, UI, and commercial linework are not included or traced. The name JESUS in three illustrations is drawn with original geometric letter polygons. Exact public-domain WEB British Edition text verified against the linked chapters.
+
+| Illustration | Scripture | Source |
+|---|---|---|
+| The Servant King | John 13:14 | https://ebible.org/engwebpb/JHN13.htm |
+| My Hope Is in Jesus | Romans 15:13 | https://ebible.org/engwebpb/ROM15.htm |
+| Seek Jesus First | Matthew 6:33 | https://ebible.org/engwebpb/MAT06.htm |
+| Love Never Fails | 1 Corinthians 13:8 (excerpt) | https://ebible.org/engwebpb/1CO13.htm |
+| Jesus, Light for the World | John 14:6 (excerpt) | https://ebible.org/engwebpb/JHN14.htm |
+| A Saviour at Bethlehem | Luke 2:11 | https://ebible.org/engwebpb/LUK02.htm |
+| The Father Provides | Psalm 145:15–16 | https://ebible.org/engwebpb/PSA145.htm |
+| Never Alone — Autumn Cross | Hebrews 13:5 (excerpt) | https://ebible.org/engwebpb/HEB13.htm |
+| Christmas Cross of Love | John 15:9 | https://ebible.org/engwebpb/JHN15.htm |
+| The Faithful One in Every Season | Hebrews 13:8 | https://ebible.org/engwebpb/HEB13.htm |
+| The Heart of Christ in Winter | John 15:13 | https://ebible.org/engwebpb/JHN15.htm |

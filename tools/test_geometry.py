@@ -16,4 +16,4 @@ for page in m['pages'][13:]:
   assert im.getpixel((round(r['x']*2),round(r['y']*2)))==r['id']+1,(page['id'],r['id'])
   count+=1
  assert (P/(page['id']+'-numbered.svg')).is_file()
-print(f'PASS {count} new region label centres are topmost, clickable regions; all 24 numbered SVG files exist.')
+print(f'PASS {count} new region label centres are topmost, clickable regions; all newly generated numbered SVG files exist.')
