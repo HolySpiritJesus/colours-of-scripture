@@ -1,3 +1,13 @@
+# v0.4.0 — Five new illustrations
+
+- Five original CC0 SVG illustrations; thirteen pictures, 1,170 numbered regions total.
+- The Cross of New Life, Christmas and New Year with Jesus, King David — Psalm 23, Mary worshipping beside baby Jesus, and Jesus — I Have Overcome the World.
+- Verified public-domain WEB British Edition Scripture. All eight prior pictures and region identifiers are retained.
+- No ads, accounts, application tracking or external runtime dependencies. Offline HTML and source ZIP included.
+- Automated logic tests cover all 13 illustrations and upgrade progress. Physical device testing is not claimed.
+
+Application: GPL-3.0-or-later. Artwork: CC0-1.0 to the extent legally possible. Scripture: public domain.
+
 # v0.3.0 — Mary’s song of praise
 
 - Added an original CC0 stained-glass-style composition of Mary in prayer, with a cross, doves and flowers: 172 numbered colourable regions and 18 palette colours.

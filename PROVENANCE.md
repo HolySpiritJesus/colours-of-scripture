@@ -26,6 +26,22 @@ The seventh illustration is newly composed original geometric SVG art inspired o
 
 The eighth illustration is an original, asymmetrical stained-glass-style vector composition of Mary praying, with doves, flowers and a cross. It was inspired by general devotional motifs only; no pixels, linework or interface assets from the supplied commercial screenshot were used. Facial ink details are non-interactive. Scripture wording was verified against the cited WEB British Edition.
 
-The precise verses, artwork geometry and palettes are also recorded in dist/artwork_manifest.json. The HTML, manifest and accompanying licences in dist/ are the v0.3.0 public beta. No private development audit or tester records are included.
+The precise verses, artwork geometry and palettes are also recorded in dist/artwork_manifest.json. The HTML, manifest and accompanying licences in dist/ are the v0.4.0 public beta. No private development audit or tester records are included.
 
 There are no external runtime libraries, SDKs, fonts or asset dependencies.
+
+## v0.4.0 additions
+
+Five original vector scenes, composed from general biblical themes only; original screenshots are not redistributed and no commercial artwork is traced or incorporated. All new artwork is CC0-1.0 to the extent legally possible. Exact WEB British Edition text verified at the following chapter sources:
+
+| Scene | Scripture | Source |
+|---|---|---|
+| Cross of New Life | 2 Corinthians 5:17 | https://ebible.org/engwebpb/2CO05.htm |
+| Cross of New Life | Romans 6:4 | https://ebible.org/engwebpb/ROM06.htm |
+| Christmas and New Year | Luke 2:11 | https://ebible.org/engwebpb/LUK02.htm |
+| Christmas and New Year | Revelation 21:5 | https://ebible.org/engwebpb/REV21.htm |
+| King David | Psalm 23 | https://ebible.org/engwebpb/PSA023.htm |
+| King David | Psalm 100:2 | https://ebible.org/engwebpb/PSA100.htm |
+| Mary worshipping | Luke 2:19; Luke 2:7 | https://ebible.org/engwebpb/LUK02.htm |
+| Overcome the World | John 16:33 | https://ebible.org/engwebpb/JHN16.htm |
+| Overcome the World | Romans 8:37–39 | https://ebible.org/engwebpb/ROM08.htm |
