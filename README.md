@@ -43,7 +43,7 @@ Please use [GitHub Issues](https://github.com/HolySpiritJesus/colours-of-scriptu
 - Technical problems or bugs.
 - Ideas for future features.
 
-Versions 0.2.0, 0.3.0 and 0.4.0 incorporate feedback from an early user. Earlier releases remain available; future versions may respond to community needs. Please avoid including private information in public feedback.
+Versions 0.2.0 through 0.5.0 incorporate feedback from an early user. Earlier releases remain available; future versions may respond to community needs. Please avoid including private information in public feedback.
 
 ## Software freedom and licensing
 
@@ -65,15 +65,15 @@ Scripture quotations are from the public-domain World English Bible British Edit
 
 ## Current release
 
-Version 0.4.0 — Community feedback beta.
+Version 0.5.0 — Community feedback beta.
 
-Thirteen original biblical illustrations and 1,170 interactive colouring regions. Five new scenes: The Cross of New Life (183), Christmas and New Year with Jesus (150), King David — Psalm 23 (128), Mary worshipping beside baby Jesus (123), Jesus — I Have Overcome the World (145). All eight previous pictures and region IDs remain unchanged. Choose a scene and numbered colour, tap matching regions, use zoom, hint, undo and reset, export/import progress or save your visible artwork as SVG.
+Thirty-seven original biblical illustrations and 5,404 interactive colouring regions. This release adds 24 independent stained-glass-style compositions inspired by broad biblical motifs in a privately supplied reference batch. Every previous picture and region ID remains unchanged. Choose a scene and numbered colour, tap matching regions, use zoom, hint, undo and reset, export/import progress or save your visible artwork as SVG.
 
-This is a standalone HTML5 application, not a native Android or iOS app or an installable PWA. The source in `dist/` matches the published beta. The original vector geometry is recorded in `dist/artwork_manifest.json`; seven standalone numbered SVG illustrations are also available in `dist/`.
+This is a standalone HTML5 application, not a native Android or iOS app or an installable PWA. The source in `dist/` is the release application. The online site offers a source ZIP; when playing offline, you already have that source package. The original vector geometry is recorded in `dist/artwork_manifest.json`; 31 standalone numbered SVG illustrations are also available in `dist/`.
 
 ## Development and tests
 
-Edit `dist/index.html` and keep the artwork manifest consistent. Run `node test_logic.cjs` with Node.js (no packages required). The automated tests use a minimal DOM shim, not a real touchscreen/browser test. See [contribution guidelines](CONTRIBUTING.md).
+Edit `dist/index.html` and keep the artwork manifest consistent. The new v0.5.0 drawing generator is `tools/generate_v050.py` (Python, NumPy, Pillow and SciPy; only needed to regenerate artwork, not to play). Run `node test_logic.cjs` with Node.js (no packages required). The automated tests use a minimal DOM shim, not a real touchscreen/browser test. See [contribution guidelines](CONTRIBUTING.md).
 
 **Created to share freely, with love, in the name of Jesus Christ.**
 

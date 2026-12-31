@@ -1,3 +1,11 @@
+# v0.5.0 — 24 new illustrations
+
+- 24 original CC0 numbered SVG pictures; **37 illustrations and 5,404 interactive regions** total.
+- 4,234 new regions with independent scene IDs. All 13 prior pictures, their artwork and saved region IDs remain unchanged.
+- Verified public-domain WEB British Edition Scripture and linked chapter provenance.
+- Offline HTML, numbered SVGs, editable manifest, original generator, and GPL/CC0 licences included. No accounts, ads, application tracking or external runtime assets.
+- Automated logic and geometry checks; no claim of physical-device testing.
+
 # v0.4.0 — Five new illustrations
 
 - Five original CC0 SVG illustrations; thirteen pictures, 1,170 numbered regions total.

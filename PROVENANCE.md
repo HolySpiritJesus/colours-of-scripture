@@ -45,3 +45,34 @@ Five original vector scenes, composed from general biblical themes only; origina
 | Mary worshipping | Luke 2:19; Luke 2:7 | https://ebible.org/engwebpb/LUK02.htm |
 | Overcome the World | John 16:33 | https://ebible.org/engwebpb/JHN16.htm |
 | Overcome the World | Romans 8:37–39 | https://ebible.org/engwebpb/ROM08.htm |
+
+## v0.5.0 additions
+
+24 new independently composed, numbered vector scenes. The reference screenshots motivated broad themes only; no screenshot, traced outline, commercial artwork, UI or source pixels are included. Each new scene has a stable ID and dedicated numbered SVG. All original vector artwork geometry is dedicated under CC0-1.0 to the extent legally possible. Quotes are WEB British Edition, public domain. Repeated verses retain their existing verified wording; newly selected verses were checked against eBible chapter sources.
+
+| Scene | Scripture | Source | Regions |
+|---|---|---|---:|
+| Come to Me and Find Rest | Matthew 11:28 | https://ebible.org/engwebpb/MAT11.htm | 191 |
+| Christmas at the Cross | Isaiah 9:6 | https://ebible.org/engwebpb/ISA09.htm | 154 |
+| The Name Above Every Name | Philippians 2:10–11 (excerpt) | https://ebible.org/engwebpb/PHP02.htm | 200 |
+| Jesus at Prayer | Mark 1:35 | https://ebible.org/engwebpb/MRK01.htm | 205 |
+| The Gift of Christ | Luke 2:11 | https://ebible.org/engwebpb/LUK02.htm | 145 |
+| Jesus Christ Is Lord | Philippians 2:11 (excerpt) | https://ebible.org/engwebpb/PHP02.htm | 147 |
+| The Spirit and the Word | Mark 1:10 | https://ebible.org/engwebpb/MRK01.htm | 154 |
+| Bread, Wine and Light | John 6:35 (excerpt) | https://ebible.org/engwebpb/JHN06.htm | 145 |
+| Comfort in Times of Sorrow | Psalm 34:18 | https://ebible.org/engwebpb/PSA034.htm | 222 |
+| The Love of Christ | John 15:12 | https://ebible.org/engwebpb/JHN15.htm | 215 |
+| My Refuge and My Fortress | Psalm 91:2 | https://ebible.org/engwebpb/PSA091.htm | 155 |
+| Mary in Prayer | Luke 1:46–47 (excerpt) | https://ebible.org/engwebpb/LUK01.htm | 191 |
+| His Mercies Never Fail | Lamentations 3:22–23 | https://ebible.org/engwebpb/LAM03.htm | 206 |
+| Pray Without Ceasing | 1 Thessalonians 5:17 | https://ebible.org/engwebpb/1TH05.htm | 155 |
+| Faith, Hope and Love | 1 Corinthians 13:13 | https://ebible.org/engwebpb/1CO13.htm | 191 |
+| Christmas Together | Acts 20:35 (excerpt) | https://ebible.org/engwebpb/ACT20.htm | 142 |
+| The Shepherd and the Cross | Psalm 23:1 | https://ebible.org/engwebpb/PSA023.htm | 198 |
+| The Shepherd of Green Pastures | Psalm 23:1–2 (excerpt) | https://ebible.org/engwebpb/PSA023.htm | 198 |
+| The Open Arms of Jesus | Matthew 11:28 | https://ebible.org/engwebpb/MAT11.htm | 218 |
+| Jesus Is the Gift | John 3:16 | https://ebible.org/engwebpb/JHN03.htm | 148 |
+| Take Heart: Christ Overcomes | John 16:33 | https://ebible.org/engwebpb/JHN16.htm | 153 |
+| Mary and Jesus at Bethlehem | Luke 2:19 | https://ebible.org/engwebpb/LUK02.htm | 153 |
+| Butterflies and the Cross of Renewal | 2 Corinthians 5:17 | https://ebible.org/engwebpb/2CO05.htm | 171 |
+| Christmas and New Year Blessings | Luke 2:11 | https://ebible.org/engwebpb/LUK02.htm | 177 |
